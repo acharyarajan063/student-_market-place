@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "994414906109",
+    "project_id": "student-marketplace-781e0",
+    "storage_bucket": "student-marketplace-781e0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:994414906109:android:1926c183364400a4274c94",
+        "android_client_info": {
+          "package_name": "com.example.student_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEjvlCIX-r8imFzNK3OAVmbfwpI0extcc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
